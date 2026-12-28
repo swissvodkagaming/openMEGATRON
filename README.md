@@ -3,17 +3,24 @@
 
 ### Powerful by nature. Private by design.
 
-**Open Source | Local-First AI | Windows 10/11 | Apache 2.0**
+**Open Source | Local-First AI | Windows 10/11 | Android, macOS & Linux previews | Apache 2.0**
 
 ---
 
 ## Download OpenMEGATRON
 
-### [Download OpenMEGATRON V1.0.0](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/V1.0.0)
+### [Download OpenMEGATRON 1.5.0](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/v1.5.0)
 
-Download the application ZIP from the **Assets** section of the release page.
+| Platform | Installer or app | ZIP alternative |
+|---|---|---|
+| Windows 10/11 x64 | **[Setup.exe](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Setup.exe)** | [Windows ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-v1.5.0-Windows-x64.zip) |
+| Android 8+ · preview | **[Signed APK](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Android.apk)** | — |
+| macOS 14+ · preview | **[Universal .app (ZIP)](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-macOS-Universal.zip)** | Intel & Apple Silicon |
+| Linux desktop · preview | **[Debian / Ubuntu x64](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-amd64.deb)** · **[ARM64](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-arm64.deb)** | [x64 ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-amd64.zip) · [ARM64 ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-arm64.zip) |
 
-[View all releases](https://github.com/swissvodkagaming/openMEGATRON/releases)
+[Full source ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-v1.5.0.zip) · [SHA-256 checksums](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/SHA256SUMS.txt) · [Changelog](CHANGELOG.md) · [View all releases](https://github.com/swissvodkagaming/openMEGATRON/releases)
+
+Windows has the full desktop assistant. The standalone previews support notes, in-app reminders, arithmetic and optional chat with a model server on the same device. Desktop automation, background wake listening and the Colibri manager are Windows features.
 
 ---
 
@@ -105,16 +112,21 @@ Automatic model unloading helps reduce unnecessary memory consumption when the a
 
 ## Installation
 
-Getting started with OpenMEGATRON requires no programming knowledge.
+### Windows
 
-1. Visit the [OpenMEGATRON V1.0.0 release page](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/V1.0.0).
-2. Download the application ZIP from the Assets section.
-3. Extract the ZIP archive.
-4. Double-click `INSTALL.bat`.
-5. Follow the guided installation process.
-6. Launch OpenMEGATRON using the automatically created desktop shortcut.
+1. Download **Setup.exe** above. For the ZIP option, extract it and double-click `INSTALL.bat`.
+2. Follow the guided setup, then start MEGATRON from the desktop shortcut.
+3. In **Settings → Colibri models**, open the model manager to install or link your chosen model. Restart MEGATRON. Model weights are never installed automatically.
 
-### Automatic Setup
+### Android, macOS and Linux previews
+
+- **Android** — Open the signed APK on your phone and follow Android's install prompt. Use an up-to-date System WebView. Share text to MEGATRON as a draft, or tap Speak on devices with on-device recognition.
+- **macOS** — Extract the universal ZIP, move MEGATRON.app to Applications and open it. The preview is not notarized. macOS may block it.
+- **Linux** — Open the matching .deb in your software installer. For the portable ZIP, extract it, then run `chmod +x openmegatron && ./openmegatron` in that folder.
+
+On Mac and Linux the launcher opens a local page in your default browser. On all previews, type **Help** for offline tools. For AI chat, start a compatible local server and choose **Settings → Detect models**. [Platform guide and limitations](PLATFORMS.md)
+
+### Automatic Setup for Windows
 
 The installer handles:
 
@@ -129,7 +141,7 @@ The installer handles:
 
 The application also includes maintenance utilities for updating, repairing and uninstalling the software.
 
-## System Requirements
+## Windows System Requirements
 
 | Component | Requirement |
 |---|---|
@@ -227,6 +239,6 @@ Your feedback and support help shape the future of the project.
 
 ### One download. One installer. One desktop shortcut. One intelligent assistant.
 
-### [Download OpenMEGATRON V1.0.0](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/V1.0.0)
+### [Download OpenMEGATRON 1.5.0](#download-openmegatron)
 
 **Powerful by nature. Private by design.**
