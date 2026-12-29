@@ -1,5 +1,12 @@
 # OpenMEGATRON changelog
 
+## 1.6.1 · Windows stable
+
+- Setup finds existing installations and asks before replacing program files. Upgrades retain local data, connections, preferences and Colibri model registrations.
+- Windows checks GitHub for stable releases on startup and every 12 hours. It verifies the update signature and installer checksum before asking to quit and install. Automatic checks can be disabled in setup or the tray.
+- Choose from 15 interface languages in setup and in the app. Translations are awaiting native-speaker review.
+- [Download Windows 1.6.1](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/v1.6.1). Android, macOS and Linux remain previews.
+
 ## 1.5.0
 
 - **Windows** — Added a single Setup.exe download with embedded package verification. The smaller Windows ZIP and full source archive remain available. Settings → Colibri models → Check model readiness shows free memory, storage, detected GPU usage, model links and a suggested installed model. Language models remain a manual choice.
