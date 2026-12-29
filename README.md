@@ -9,16 +9,18 @@
 
 ## Download OpenMEGATRON
 
-### [Download OpenMEGATRON 1.5.0](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/v1.5.0)
+### [Download OpenMEGATRON 1.6.1](https://github.com/swissvodkagaming/openMEGATRON/releases/tag/v1.6.1)
 
 | Platform | Installer or app | ZIP alternative |
 |---|---|---|
-| Windows 10/11 x64 | **[Setup.exe](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Setup.exe)** | [Windows ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-v1.5.0-Windows-x64.zip) |
+| Windows 10/11 x64 | **[Setup.exe](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.6.1/openMEGATRON-Setup.exe)** | [Windows ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.6.1/openMEGATRON-v1.6.1-Windows-x64.zip) |
 | Android 8+ · preview | **[Signed APK](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Android.apk)** | — |
 | macOS 14+ · preview | **[Universal .app (ZIP)](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-macOS-Universal.zip)** | Intel & Apple Silicon |
 | Linux desktop · preview | **[Debian / Ubuntu x64](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-amd64.deb)** · **[ARM64](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-arm64.deb)** | [x64 ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-amd64.zip) · [ARM64 ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-Linux-arm64.zip) |
 
-[Full source ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/openMEGATRON-v1.5.0.zip) · [SHA-256 checksums](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.5.0/SHA256SUMS.txt) · [Changelog](CHANGELOG.md) · [View all releases](https://github.com/swissvodkagaming/openMEGATRON/releases)
+[Full source ZIP](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.6.1/openMEGATRON-v1.6.1.zip) · [SHA-256 checksums](https://github.com/swissvodkagaming/openMEGATRON/releases/download/v1.6.1/SHA256SUMS.txt) · [Changelog](CHANGELOG.md) · [View all releases](https://github.com/swissvodkagaming/openMEGATRON/releases)
+
+**Upgrading Windows?** Quit MEGATRON from the tray, run Setup.exe and confirm the detected folder. Setup keeps your profile, model links and saved connections. Future stable updates download from GitHub and ask before installation. You can disable automatic downloads in setup or the tray menu.
 
 Windows has the full desktop assistant. The standalone previews support notes, in-app reminders, arithmetic and optional chat with a model server on the same device. Desktop automation, background wake listening and the Colibri manager are Windows features.
 
@@ -239,6 +241,6 @@ Your feedback and support help shape the future of the project.
 
 ### One download. One installer. One desktop shortcut. One intelligent assistant.
 
-### [Download OpenMEGATRON 1.5.0](#download-openmegatron)
+### [Download OpenMEGATRON 1.6.1](#download-openmegatron)
 
 **Powerful by nature. Private by design.**
